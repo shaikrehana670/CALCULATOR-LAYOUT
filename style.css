@@ -1,0 +1,35 @@
+.mainDiv {
+    margin: 10px;
+    background-color: black;
+}
+
+.partDiv {
+    background-color: beige;
+    height: 25%;
+    margin: 10px;
+}
+
+.rowDiv {
+    display: flex;
+}
+
+.firstDiv {
+    background-color: blueviolet;
+    width: 25%;
+    height: 50px;
+    margin: 10px;
+}
+
+.secDiv {
+    background-color: blueviolet;
+    width: 25%;
+    height: 50px;
+    margin: 10px;
+}
+
+.thirDiv {
+    background-color: blueviolet;
+    width: 25%;
+    height: 50px;
+    margin: 10px;
+}
